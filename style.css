@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+body{
+    height: 100vh;
+    background: url("img/background.jpg") no-repeat center / cover;
+    padding: 50px 5%;
+}
+.container{
+    height: 100%;
+    position: relative;
+    background: rgba(255,255,255,.1);
+    border: 2px solid rgba(255,255,255,.2);;
+    border-radius: 30px;
+    backdrop-filter: blur(30px);
+    transform: scale(0);
+    animation: zoom-in 1s ease forwards;
+}
+@keyframes zoom-in {
+    100%{
+        transform: scale(1);
+    }
+}
+header{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+.home-animated{
+    transform: translateY(30px);
+    opacity:0;
+    animation: slide-in 1s ease forwards;
+    animation-delay: 1s;
+}
+@keyframes slide-in{
+    100%{
+        transform: translate(0);
+        opacity: 1;
+    }
+}
+.logo{
+    font-size: 25px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+.navbar a{
+    font-size: 18px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    border-bottom: 2px solid transparent;
+    transform: .5s;   
+}
+.navbar a:hover,
+.navbar a.active{
+    border-color: #fff;
+}
+.Home{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 50px;
+    padding: 50px 5% 0;
+    color: #fff;
+}
+.Home-details h1 {
+    font-size: 55px;
+    line-height: 1;
+}
+.Home-details h2{
+    font-size: 32px;
+
+}
+.Home-details p{
+    margin: 10px 0 20px;
+}
+.Home-details .down-social{
+    display: flex;
+    align-items: center;
+}
+.btn{
+    display:inline-block;
+    padding:10px 30px;
+    background: #fff;
+    border: 2px solid #fff;
+    border-radius: 40px;
+    box-shadow: 0 0 10px #fff;
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+}
+.btn:hover{
+    background: transparent;
+    box-shadow: none;
+    color: #fff;
+
+}
+.Home-details .down-icons{
+    margin-left: 20px;
+}
+.Home-details .down-icons a{
+    display: inline-flex;
+    padding: 8px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    font-size: 20px;
+    color: #fff;
+    text-decoration: none;
+    margin: 0 8px;
+    transition: .5s;
+}
+.Home-details .down-icons a:hover{
+    background: #fff;
+    box-shadow: 0 0 10px #fff;
+    color: #333;
+
+}
+.Home-img .img-box img{
+    position: relative;
+    display: block;
+    left: 20%;
+    width: 80%  ; 
+    object-fit: cover;
+    border-radius: 30px;
+}
